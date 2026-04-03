@@ -1,0 +1,36 @@
+
+> next16-temp@0.1.0 build:webpack
+> next build --webpack
+
+▲ Next.js 16.2.1 (webpack)
+- Experiments (use with caution):
+  ✓ globalNotFound
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 23.4s
+  Running TypeScript ...
+  Finished TypeScript in 14.7s ...
+  Collecting page data using 1 worker ...
+  Generating static pages using 1 worker (0/3) ...
+[global-not-found] rendering
+[global-not-found] fetching remote data
+[fetchRemoteData] about to fetch http://missing-service:4005/test
+[global-not-found] rendering
+[global-not-found] fetching remote data
+[fetchRemoteData] about to fetch http://missing-service:4005/test
+[fetchRemoteData] fetch failed (expected): Dynamic server usage: Route /_not-found couldn't be rendered statically because it used revalidate: 0 fetch http://missing-service:4005/test /_not-found. See more info here: https://nextjs.org/docs/messages/dynamic-server-error
+[fetchRemoteData] fetch failed (expected): Dynamic server usage: Route /_not-found couldn't be rendered statically because it used no-store fetch http://missing-service:4005/test /_not-found. See more info here: https://nextjs.org/docs/messages/dynamic-server-error
+[global-not-found] fetch result: FETCH_FAILED: Dynamic server usage: Route /_not-found couldn't be rendered stati
+[global-not-found] fetch result: FETCH_FAILED: Dynamic server usage: Route /_not-found couldn't be rendered stati
+✓ Generating static pages using 1 worker (3/3) in 1848ms
+  Finalizing page optimization ...
+  Collecting build traces ...
+
+Route (app)
+┌ ○ /
+└ ƒ /_not-found
+
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+

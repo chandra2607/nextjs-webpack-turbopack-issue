@@ -1,0 +1,77 @@
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 501B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/node:22-alpine3.20
+#2 DONE 0.1s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [1/6] FROM docker.io/library/node:22-alpine3.20@sha256:2289fb1fba0f4633b08ec47b94a89c7e20b829fc5679f9b7b298eaa2f1ed8b7e
+#4 resolve docker.io/library/node:22-alpine3.20@sha256:2289fb1fba0f4633b08ec47b94a89c7e20b829fc5679f9b7b298eaa2f1ed8b7e 0.0s done
+#4 DONE 0.1s
+
+#5 [internal] load build context
+#5 transferring context: 899.07kB 0.5s done
+#5 DONE 0.6s
+
+#6 [2/6] WORKDIR /app
+#6 CACHED
+
+#7 [3/6] COPY package.json package-lock.json* ./
+#7 CACHED
+
+#8 [4/6] RUN npm install
+#8 CACHED
+
+#9 [5/6] COPY . .
+#9 DONE 7.7s
+
+#10 [6/6] RUN npm run build
+#10 1.434 
+#10 1.434 > next16-temp@0.1.0 build
+#10 1.434 > next build
+#10 1.434 
+#10 2.312 Attention: Next.js now collects completely anonymous telemetry regarding usage.
+#10 2.314 This information is used to shape Next.js' roadmap and prioritize features.
+#10 2.314 You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+#10 2.314 https://nextjs.org/telemetry
+#10 2.314 
+#10 2.416 ▲ Next.js 16.2.1 (Turbopack)
+#10 2.418 
+#10 2.566   Creating an optimized production build ...
+#10 8.759 ✓ Compiled successfully in 5.7s
+#10 8.775   Running TypeScript ...
+#10 12.97   Finished TypeScript in 4.2s ...
+#10 12.98   Collecting page data using 1 worker ...
+#10 13.68   Generating static pages using 1 worker (0/1) ...
+#10 13.91 ✓ Generating static pages using 1 worker (1/1) in 230ms
+#10 13.93   Finalizing page optimization ...
+#10 13.96 
+#10 13.97 Route (app)
+#10 13.97 ┌ ƒ /
+#10 13.97 └ ƒ /_not-found
+#10 13.97 
+#10 13.97 
+#10 13.97 ƒ  (Dynamic)  server-rendered on demand
+#10 13.97 
+#10 DONE 14.6s
+
+#11 exporting to image
+#11 exporting layers
+#11 exporting layers 18.8s done
+#11 exporting manifest sha256:1277d212eb2d20799d28bd884482be496ae9e26192778358fd2828fce460a4d4
+#11 exporting manifest sha256:1277d212eb2d20799d28bd884482be496ae9e26192778358fd2828fce460a4d4 0.0s done
+#11 exporting config sha256:61541c8f94357309c26afb7d12260ffaf81742a50ffcdaf4fdc14451d2d3437b 0.0s done
+#11 exporting attestation manifest sha256:8411792974f7c9d5b8d08782f6f8d72c52d00f5f889b13936628ccc869c93d82
+#11 exporting attestation manifest sha256:8411792974f7c9d5b8d08782f6f8d72c52d00f5f889b13936628ccc869c93d82 0.1s done
+#11 exporting manifest list sha256:654dc844de5fe00a0275a4fa5fd3a76cc45b9b8c45fb76d03913ce2fc635c909 0.0s done
+#11 naming to docker.io/library/repro-turbo-noapi:latest
+#11 naming to docker.io/library/repro-turbo-noapi:latest done
+#11 unpacking to docker.io/library/repro-turbo-noapi:latest
+#11 unpacking to docker.io/library/repro-turbo-noapi:latest 5.5s done
+#11 DONE 24.6s

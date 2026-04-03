@@ -1,0 +1,107 @@
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 501B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/node:22-alpine3.20
+#2 DONE 0.1s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 DONE 0.0s
+
+#5 [1/6] FROM docker.io/library/node:22-alpine3.20@sha256:2289fb1fba0f4633b08ec47b94a89c7e20b829fc5679f9b7b298eaa2f1ed8b7e
+#5 resolve docker.io/library/node:22-alpine3.20@sha256:2289fb1fba0f4633b08ec47b94a89c7e20b829fc5679f9b7b298eaa2f1ed8b7e 0.1s done
+#5 DONE 0.1s
+
+#6 [2/6] WORKDIR /app
+#6 CACHED
+
+#4 [internal] load build context
+#4 transferring context: 203.38MB 5.0s
+#4 transferring context: 355.53MB 10.0s
+#4 ...
+
+#5 [1/6] FROM docker.io/library/node:22-alpine3.20@sha256:2289fb1fba0f4633b08ec47b94a89c7e20b829fc5679f9b7b298eaa2f1ed8b7e
+#5 CACHED
+
+#4 [internal] load build context
+#4 transferring context: 399.32MB 14.7s done
+#4 DONE 15.5s
+
+#7 [3/6] COPY package.json package-lock.json* ./
+#7 DONE 1.9s
+
+#8 [4/6] RUN npm install
+#8 65.89 
+#8 65.89 added 31 packages, and audited 32 packages in 1m
+#8 65.90 
+#8 65.90 8 packages are looking for funding
+#8 65.90   run `npm fund` for details
+#8 65.91 
+#8 65.91 found 0 vulnerabilities
+#8 65.92 npm notice
+#8 65.92 npm notice New major version of npm available! 10.9.2 -> 11.12.1
+#8 65.92 npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.12.1
+#8 65.92 npm notice To update run: npm install -g npm@11.12.1
+#8 65.92 npm notice
+#8 DONE 68.6s
+
+#9 [5/6] COPY . .
+#9 DONE 15.0s
+
+#10 [6/6] RUN npm run build:webpack
+#10 1.292 
+#10 1.292 > next16-temp@0.1.0 build:webpack
+#10 1.292 > next build --webpack
+#10 1.292 
+#10 2.753 Attention: Next.js now collects completely anonymous telemetry regarding usage.
+#10 2.755 This information is used to shape Next.js' roadmap and prioritize features.
+#10 2.757 You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+#10 2.757 https://nextjs.org/telemetry
+#10 2.757 
+#10 2.913 ▲ Next.js 16.2.1 (webpack)
+#10 2.923 
+#10 4.120   Creating an optimized production build ...
+#10 39.84 ✓ Compiled successfully in 27.5s
+#10 39.88   Running TypeScript ...
+#10 50.69   Finished TypeScript in 10.8s ...
+#10 50.76   Collecting page data using 1 worker ...
+#10 57.30   Generating static pages using 1 worker (0/1) ...
+#10 57.79 [not-found] component evaluated
+#10 57.79 [not-found] rendering
+#10 57.79 [not-found] fetching remote data
+#10 57.79 [fetchRemoteData] about to fetch http://missing-service:4005/test
+#10 57.79 [fetchRemoteData] fetch failed (expected): Dynamic server usage: Route /_global-error couldn't be rendered statically because it used revalidate: 0 fetch http://missing-service:4005/test /_global-error. See more info here: https://nextjs.org/docs/messages/dynamic-server-error
+#10 57.79 [not-found] fetch result: FETCH_FAILED: Dynamic server usage: Route /_global-error couldn't be rendered st
+#10 58.45 ✓ Generating static pages using 1 worker (1/1) in 1161ms
+#10 60.30   Finalizing page optimization ...
+#10 60.30   Collecting build traces ...
+#10 76.75 
+#10 76.76 Route (app)
+#10 76.76 ┌ ƒ /
+#10 76.76 └ ƒ /_not-found
+#10 76.76 
+#10 76.76 
+#10 76.76 ƒ  (Dynamic)  server-rendered on demand
+#10 76.77 
+#10 DONE 79.5s
+
+#11 exporting to image
+#11 exporting layers
+#11 exporting layers 69.5s done
+#11 exporting manifest sha256:116e115ec1761843eac07673c92e8e0c066982715163938cc0a057d54e7cfffd 0.2s done
+#11 exporting config sha256:cc4087e4724d07b34653fc441f658d5d2e3a49709a194cbc94d919eec36fc5e1
+#11 exporting config sha256:cc4087e4724d07b34653fc441f658d5d2e3a49709a194cbc94d919eec36fc5e1 0.2s done
+#11 exporting attestation manifest sha256:5b3f848f15bcb6d790cd80e7f5a9c78207861646c0b8118516eab7797b366abf
+#11 exporting attestation manifest sha256:5b3f848f15bcb6d790cd80e7f5a9c78207861646c0b8118516eab7797b366abf 0.2s done
+#11 exporting manifest list sha256:977e4e1e04a24cb8eecc6ceee63339f7705895d167331061c69c83e994c85571
+#11 exporting manifest list sha256:977e4e1e04a24cb8eecc6ceee63339f7705895d167331061c69c83e994c85571 0.1s done
+#11 naming to docker.io/library/repro-webpack:latest 0.0s done
+#11 unpacking to docker.io/library/repro-webpack:latest
+#11 unpacking to docker.io/library/repro-webpack:latest 38.4s done
+#11 DONE 108.8s

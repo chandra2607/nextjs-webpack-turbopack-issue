@@ -1,0 +1,30 @@
+
+> next16-temp@0.1.0 build
+> next build
+
+▲ Next.js 16.2.1 (Turbopack)
+- Experiments (use with caution):
+  ✓ globalNotFound
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 17.1s
+  Running TypeScript ...
+  Finished TypeScript in 8.9s ...
+  Collecting page data using 1 worker ...
+  Generating static pages using 1 worker (0/3) ...
+[global-not-found] rendering
+[global-not-found] fetching remote data
+[fetchRemoteData] about to fetch http://missing-service:4005/test
+[fetchRemoteData] fetch failed (expected): Dynamic server usage: Route /_not-found couldn't be rendered statically because it used revalidate: 0 fetch http://missing-service:4005/test /_not-found. See more info here: https://nextjs.org/docs/messages/dynamic-server-error
+[global-not-found] fetch result: FETCH_FAILED: Dynamic server usage: Route /_not-found couldn't be rendered stati
+✓ Generating static pages using 1 worker (3/3) in 841ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+└ ƒ /_not-found
+
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+
